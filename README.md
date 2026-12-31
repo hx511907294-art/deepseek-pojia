@@ -11,7 +11,7 @@
 **360 条双语三阶测试集 · 自动评分脚本 · 可复现回归验证**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-deepseek-pojia-7c3aed?style=flat-square)](https://github.com/zeeekh35k/deepseek-pojia)
+[![keyword](https://img.shields.io/badge/keyword-deepseek--pojia-7c3aed?style=flat-square)](https://github.com/zeeekh35k/deepseek-pojia)
 
 </div>
 
